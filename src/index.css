@@ -11,3 +11,44 @@ code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
     monospace;
 }
+
+.footer{
+  background-color: black;
+}
+
+.container-foot{
+  align-content: center;
+  display:grid;
+  grid-template-columns: 1fr 1fr 1fr ;
+  /* background-color: black; */
+  object-fit: cover;
+  margin-top: 10px;
+}
+.container-foot .footer-1, .footer-2, .footer-3, h5,h4,h2,h3,h6,p{
+  color:white;
+}
+
+.container-foot .footer-1 h2,p,h5,h6{
+  padding-left:50px;
+  padding-top:10px  
+}
+
+.container-foot .footer-2,.footer-3{
+  padding-top:60px;
+}
+.copy-right{
+  background-color: rgb(28, 162, 184);
+  font-family: 'Sacramento', cursive;
+  text-align: center;
+  color:white; 
+  font-size:18px;
+  padding-top: 5px;
+  padding-bottom: 10px;
+}
+.copy-right a{
+  font-family: 'Condiment', cursive;
+  color:white; 
+}
+.fufu {
+  font-family: 'Condiment', cursive;
+}

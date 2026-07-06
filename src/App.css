@@ -1,38 +1,163 @@
-.App {
+/* css app.js */
+.main-head-of-products {
+  color: black;
   text-align: center;
 }
-
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.colored-word-bigger-size {
+  color: #f84258;
+  font-size: 35px;
+}
+.bg-images {
+  text-align: center;
+  border-radius: 50px;
+  background-color: #f3f3f3;
+}
+.bg-images img {
+  width: 800px;
+  object-fit: cover;
+}
+.msg-ps {
+  color: black;
+  text-align: center;
+  padding-bottom: 30px;
+}
+.colored-word {
+  color: #f84258;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+/* css home.jsx */
+.img {
+  border-top-left-radius: 20px;
+  border-top-right-radius: 20px;
+  border-bottom-left-radius: 20px;
+  border-bottom-right-radius: 20px;
+}
+.img-0{
+  border-top-right-radius: 20px;
+  border-bottom-right-radius: 20px;
+}
+.img-00{
+  border-top-left-radius: 20px;
+  border-bottom-left-radius: 20px;
+}
+.img-1 {
+  transform: scale(1);
+  transition: all 0.3s ease-out;
+}
+.img-1:hover {
+  transform: scale(1.1);
+  transition: all 0.3s ease-in;
+}
+.img-1 {
+  border-top-left-radius: 20px;
+  border-top-right-radius: 20px;
+  border-bottom-left-radius: 20px;
+  border-bottom-right-radius: 20px;
+}
+.pic-grid-img-1 {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  grid-gap: 25px;
+  overflow: hidden;
+}
+.info-of-img-below {
+  text-align: center;
+  color: #ffffff;
+  background-color: #f84258;
+  padding-bottom: 5px;
+  border-top-left-radius: 20px;
+  border-top-right-radius: 20px;
+  border-bottom-left-radius: 20px;
+  border-bottom-right-radius: 20px;
+}
+.index-grid-img-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  grid-gap: 14px;
+  overflow: hidden;
+  /* margin-left:20px; */
+  /* margin-right: 20px; */
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+.index-grid-img-2 img:nth-child(3) {
+  height: 240px;
+  width: 423px;
+  object-fit: cover;
+}
+.index-grid-img-2 img:nth-child(1) {
+  height: 240px;
+  width: 423px;
+  object-fit: cover;
+}
+.index-grid-img-2 img:nth-child(4) {
+  height: 240px;
+  width: 423px;
+  object-fit: cover;
+}
+.index-grid-img-2 img:nth-child(2) {
+  height: 240px;
+  width: 423px;
+  object-fit: cover;
+}
+.index-grid-img-2 img:nth-child(5) {
+  height: 240px;
+  width: 423px;
+  object-fit: cover;
+}
+.index-grid-img-2 img:nth-child(6) {
+  height: 240px;
+  width: 423px;
+  object-fit: cover;
+}
+.head-of-offer {
+  padding-left: 50px;
+  color: black;
+}
+.para-of-offer {
+  padding-left: 50px;
+  color: black;
+}
+.index-grid-img-3 {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-row-start: 1;
+  grid-row-end: 3;
+  overflow: hidden;
+  grid-gap: 24px;
+}
+.img-3 {
+  width: 308px;
+  height: 450px;
+  border-top-left-radius: 250px;
+  border-top-right-radius: 250px;
+  border-bottom-left-radius: 250px;
+  border-bottom-right-radius: 250px;
+}
+.img-3 {
+  transform: scale(1);
+  transition: all 0.3s ease-out;
+}
+.img-3:hover {
+  transform: scale(1.1);
+  transition: all 0.3s ease-in;
 }
 
-.App-link {
-  color: #61dafb;
+/* css card.jsx */
+.card-title {
+  padding-left: 0%;
+  color: black;
 }
-
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.card-text {
+  padding-top: 0%;
+  padding-left: 0%;
+  color: black;
+}
+.link-1 {
+  padding-left: 10px;
+  color: rgb(28, 162, 184);
+}
+.button {
+  text-align: center;
+  padding-top: 20px;
+  padding-bottom: 20px;
 }
